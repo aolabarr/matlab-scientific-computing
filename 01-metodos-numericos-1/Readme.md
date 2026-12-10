@@ -22,8 +22,8 @@ Implementaciones propias de los métodos de la asignatura. Cada carpeta es autoc
 | [`05 · Integración`](metodos/05-integracion) | **Newton-Cotes:** trapecio y Simpson 1/3, para funciones, tablas de datos e integrales dobles<br>**Cuadraturas de Gauss:** Legendre, Chebyshev (simples y dobles) y Laguerre en intervalos [a, ∞)<br>**Nodos y pesos** de Legendre, Chebyshev, Laguerre y Hermite a partir de la recurrencia de los polinomios ortogonales |
 | [`06 · Problemas de valor inicial`](metodos/06-pvi) | **Un paso:** Euler explícito, Heun y Runge-Kutta 4<br>**Implícitos:** Euler implícito y trapecio, con Newton-Raphson<br>**Multipaso:** Adams-Bashforth de orden 2, 3 y 4 y Adams-Moulton de 2 pasos<br>**Modelos:** Malthus, Verhulst, SIR y péndulo |
 | [`08 · Sistemas lineales`](metodos/08-sistemas-lineales) | Método iterativo de Jacobi, comparado con Gauss-Jordan |
-| [`09 · Ecuaciones no lineales`](metodos/09-ecuaciones-no-lineales) | Newton, secante, Steffensen, Traub, Ostrowski, Jarratt, trapecios, Halley, Chebyshev y Super-Halley, con cálculo del orden de convergencia computacional (ACOC) |
-| [`10 · Sistemas no lineales`](metodos/10-sistemas-no-lineales) | Newton, Traub, Jarratt, Golden Ratio, NA y RN para sistemas, con el jacobiano calculado de forma simbólica |
+| [`09 · Ecuaciones no lineales`](metodos/09-ecuaciones-NL) | Newton, secante, Steffensen, Traub, Ostrowski, Jarratt, trapecios, Halley, Chebyshev y Super-Halley, con cálculo del orden de convergencia computacional (ACOC) |
+| [`10 · Sistemas no lineales`](metodos/10-sistemas-NL) | Newton, Traub, Jarratt, Golden Ratio, NA y RN para sistemas, con el jacobiano calculado de forma simbólica |
 
 > Los temas 9 y 10 parten de la estructura del código de la asignatura (Newton, secante, Traub, Golden Ratio y Jarratt). El resto de métodos y la adaptación a sistemas definidos en fichero son propios.
 
