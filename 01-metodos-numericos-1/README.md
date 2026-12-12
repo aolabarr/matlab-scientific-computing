@@ -6,7 +6,7 @@ Interpolación, integración numérica, problemas de valor inicial y resolución
 
 | | Tema | Contenido |
 |---|---|---|
-| [`act-01`](act-01) | Interpolación | Interpolación lineal a trozos, polinomio de Newton y polinomio de Hermite sobre un conjunto de 8 puntos |
+| [`act‑01`](act-01) | Interpolación | Interpolación lineal a trozos, polinomio de Newton y polinomio de Hermite sobre un conjunto de 8 puntos |
 | [`act-02`](act-02) | Integración numérica | Longitud de curva, área y volumen de una semiesfera con trapecio, Simpson 1/3 y Gauss-Legendre, simples y dobles |
 | [`act-03`](act-03) | Problemas de valor inicial · *trabajo en grupo (Grupo 7)* | Oscilador forzado en resonancia, ecuación rígida (Euler explícito frente a implícito) y oscilador de Van der Pol (Adams-Bashforth de orden 2 y 4) |
 
