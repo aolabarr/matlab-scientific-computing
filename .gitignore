@@ -1,0 +1,39 @@
+# MATLAB
+*.asv
+*.m~
+*.mex*
+*.mlappinstall
+*.mltbx
+*.p
+helpsearch*/
+codegen/
+resources/project/
+
+# Simulink
+*.slxc
+*.autosave
+*.slx.r20*
+*.mdl.r20*
+slprj/
+sccprj/
+*_ert_rtw/
+*_grt_rtw/
+*_rtw/
+*.bak
+
+# Salidas generadas (Excel de resultados)
+*.xlsx
+*.xls
+
+# Octave
+octave-workspace
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+desktop.ini
+~$*
+
+# Editores
+.vscode/
+*.swp
